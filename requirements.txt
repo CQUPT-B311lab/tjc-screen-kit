@@ -1,0 +1,8 @@
+# 只有这两样是第三方依赖，标准库里没有。
+#
+#   pillow    —— 画素材（draw_assets.py）、把 .i 解成 PNG（i_to_png.py）、生成预览图
+#   pyserial  —— 连屏：tjc_sim.py / screen.py
+#
+# 只做"生成 .HMI + 自检"的话，两个都可以不装。
+pillow>=9.0
+pyserial>=3.5

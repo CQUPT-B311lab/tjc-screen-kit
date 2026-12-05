@@ -1,0 +1,9 @@
+out/*
+!out/.gitkeep
+__pycache__/
+*.pyc
+*.zi
+*.HMI
+*.HMI.gz
+*.tft
+/reference/

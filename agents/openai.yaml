@@ -1,0 +1,4 @@
+interface:
+  display_name: "TJC Screen Kit"
+  short_description: "Code-generate, self-check, compile, flash and verify TJC serial-screen UIs"
+  default_prompt: "Use $tjc-screen-kit to build, verify, flash or troubleshoot this TJC/USART HMI serial-screen project."
