@@ -11,13 +11,7 @@ python kit.py doctor
 python kit.py demo
 ```
 
-`demo` 无需硬件、编辑器或第三方 Python 包。它运行自产工程回归，生成 `out/minimal.HMI` 空白页，并执行四层结构检查。提供本地 ASCII `.zi` 可生成带文本和按钮的示例：
-
-```sh
-python kit.py demo --font path/to/ascii.zi
-```
-
-绘图需要 Pillow，串口操作需要 pyserial。完整的字体准备、生成、编译、刷写及调试步骤见 [USAGE.md](USAGE.md)。智能体入口见 [SKILL.md](SKILL.md)。
+`demo` 无需硬件、编辑器或第三方 Python 包。它运行自产工程回归，生成并检查 `out/minimal.HMI`。字库与串口配置、项目接入、编译和刷写步骤见 [使用手册](USAGE.md)。智能体入口见 [SKILL.md](SKILL.md)。
 
 ## 来源与许可
 
